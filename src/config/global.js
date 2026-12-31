@@ -374,7 +374,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06  <br> Responsable Ecosistema Virtual de Recursos Educativos Digitales  ',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -383,16 +383,16 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Eliana Audrey Manchola Pérez ',
-          cargo: 'Experto temático ',
+          nombre: 'Eliana Audrey Manchola Pérez',
+          cargo: 'Experto temático',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila ',
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Paola Alexandra Moya ',
-          cargo: 'Evaluadora instruccional ',
+          nombre: 'Paola Alexandra Moya',
+          cargo: 'Evaluadora instruccional',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila ',
+            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
       ],
     },
@@ -412,38 +412,38 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Alejandro Delgado Acosta ',
-          cargo: 'Intérprete lenguaje de señas  ',
+          nombre: 'Alejandro Delgado Acosta',
+          cargo: 'Intérprete lenguaje de señas',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Cristhian Giovanni Gordillo Segura ',
-          cargo: 'Intérprete lenguaje de señas ',
+          nombre: 'Cristhian Giovanni Gordillo Segura',
+          cargo: 'Intérprete Lenguaje de señas',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Juan Pablo Rojas Polania ',
-          cargo: 'Animador y productor audiovisual ',
+          nombre: 'Juan Pablo Rojas Polania',
+          cargo: 'Animador y productor multimedia',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Carlos Eduardo Garavito Parada ',
-          cargo: 'Animador y productor audiovisual ',
+          nombre: 'Carlos Eduardo Garavito Parada',
+          cargo: 'Animador y productor multimedia',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Maria Carolina Tamayo Lopez ',
-          cargo: 'Locución ',
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'German Acosta Ramos ',
-          cargo: 'Locución ',
+          nombre: 'German Acosta Ramos',
+          cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
